@@ -1,88 +1,209 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SHANU DIGITAL SERVICES - Registration</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register Now | SHANU DIGITAL SERVICES</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#081426;color:#fff;font-family:Arial;padding:20px}
-.container{max-width:600px;margin:20px auto;background:#11243d;padding:24px;border-radius:16px;border:1px solid #b8954b}
-h2{text-align:center;color:#e5c477}
-p{text-align:center;color:#cbd5e1}
-input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #52647b;border-radius:8px;background:#09182b;color:white}
-label{color:#e5c477}
-button{width:100%;padding:13px;background:#c49b4e;color:#101827;border:0;border-radius:8px;font-weight:bold;margin-bottom:15px}
-.note{font-size:12px;color:#cbd5e1;line-height:1.5}
+body{margin:0;background:#f7f9fc;color:#182b49;font-family:Arial,sans-serif}
+header{background:white;border-bottom:2px solid #c49a42;padding:15px 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:21px;font-weight:800;color:#102d58}
+.logo span{color:#c49a42}
+nav a{color:#18345c;text-decoration:none;margin-left:20px;font-weight:bold}
+.hero{text-align:center;padding:28px 12px;background:linear-gradient(120deg,#edf4ff,#fff)}
+.hero h1{font-size:34px;margin:5px;color:#102d58}
+.hero p{color:#68768b}
+.container{max-width:1100px;margin:25px auto;padding:0 15px}
+.title{text-align:center;margin:20px 0;color:#18345c}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plan{background:white;border:1px solid #dce3ed;border-radius:13px;overflow:hidden;box-shadow:0 4px 15px #152e5010;display:flex;flex-direction:column}
+.plan.selected{border:2px solid #1763d1;box-shadow:0 4px 18px #1763d126}
+.planhead{padding:20px;background:#f0f5fc}
+.plan h2{margin:0 0 10px;font-size:20px}
+.price{font-size:35px;font-weight:800;color:#bd9135}
+.lifetime{font-size:11px;letter-spacing:2px;color:#7c8798;font-weight:bold}
+.features{padding:17px 20px;flex:1}
+.features p{font-size:14px;margin:12px 0;color:#46566c}
+.features p:before{content:"✓";color:#bd9135;font-weight:bold;margin-right:9px}
+.choose{margin:0 18px 18px;padding:12px;border:0;border-radius:8px;background:#edf3fc;color:#17365f;font-weight:bold;cursor:pointer}
+.plan.selected .choose{background:#17365f;color:white}
+.next{display:block;margin:25px auto;background:#c49a42;color:white;border:0;border-radius:9px;padding:15px 55px;font-size:17px;font-weight:bold;cursor:pointer}
+.formbox{display:none;background:white;border:1px solid #e0e6ef;border-radius:14px;padding:25px;margin:25px 0;box-shadow:0 5px 20px #18345c0b}
+.formbox.show{display:block}
+.section{font-weight:bold;color:#17365f;border-bottom:1px solid #e7ebf1;padding:10px 0;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field label{display:block;font-size:13px;font-weight:bold;margin:4px 0 6px;color:#45556b}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d5deea;border-radius:7px;background:white;font-size:14px;color:#24364e}
+textarea{min-height:65px}
+.full{grid-column:1/-1}
+.verify{display:flex;gap:7px}
+.verify button{border:0;border-radius:7px;padding:0 13px;background:#17365f;color:white;font-weight:bold;white-space:nowrap}
+.info{padding:13px;background:#fff8e8;border:1px solid #f0dfb5;border-radius:8px;color:#70551d;font-size:13px;line-height:1.6;margin:15px 0}
+.submit{width:100%;padding:15px;background:#c49a42;color:white;border:0;border-radius:8px;font-size:17px;font-weight:bold;cursor:pointer}
+.back{background:none;border:0;color:#17365f;font-weight:bold;cursor:pointer;padding:10px}
+footer{text-align:center;padding:20px;background:#102d58;color:white;margin-top:35px}
+@media(max-width:750px){.plans{grid-template-columns:1fr}.hero h1{font-size:27px}nav a{margin-left:8px;font-size:12px}.logo{font-size:16px}.grid{grid-template-columns:1fr}.full{grid-column:auto}.formbox{padding:15px}}
 </style>
 </head>
 <body>
-<div class="container">
-<h2>SHANU DIGITAL SERVICES</h2>
-<p>Membership Registration</p>
 
-<form id="registrationForm">
-<label>Membership Type</label>
-<select name="membership" required>
-<option value="">Select Membership</option>
-<option value="Retailer">Retailer</option>
-<option value="Distributor">Distributor</option>
-<option value="Super Distributor">Super Distributor</option>
-</select>
+<header>
+ <div class="logo">SHANU <span>DIGITAL SERVICES</span></div>
+ <nav><a href="/">Home</a><a href="/">Services</a><a href="#plans">Plans</a></nav>
+</header>
 
-<label>Full Name</label>
-<input name="name" required placeholder="Full Name">
+<section class="hero">
+ <h1>Register Now</h1>
+ <p>Grow Together • Go Digital</p>
+</section>
 
-<label>Father's Name</label>
-<input name="fatherName" required placeholder="Father's Name">
+<main class="container">
+ <div id="plans">
+  <h2 class="title">Choose Your Membership Plan</h2>
+  <div class="plans">
 
-<label>Date of Birth</label>
-<input name="dob" type="date" required>
+   <div class="plan" id="retailer">
+    <div class="planhead">
+     <h2>Retailer</h2>
+     <div class="price">₹111</div>
+     <div class="lifetime">LIFETIME MEMBERSHIP</div>
+    </div>
+    <div class="features">
+     <p>PAN Apply Service</p>
+     <p>Instant Coupon / Wallet</p>
+     <p>Fast ePAN</p>
+     <p>Failed Transaction Auto Refund</p>
+     <p>High Commission</p>
+     <p>Free 24/7 Support</p>
+     <p>Online Load Wallet</p>
+    </div>
+    <button class="choose" onclick="selectPlan('Retailer')">Select Retailer</button>
+   </div>
 
-<label>Mobile Number</label>
-<input name="mobile" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digit mobile number">
-<button type="button" onclick="alert('Mobile OTP service अभी backend से जोड़नी बाकी है।')">Verify Mobile OTP</button>
+   <div class="plan" id="distributor">
+    <div class="planhead">
+     <div style="color:#bd9135;font-size:11px;font-weight:bold">MOST POPULAR</div>
+     <h2>Distributor</h2>
+     <div class="price">₹222</div>
+     <div class="lifetime">LIFETIME MEMBERSHIP</div>
+    </div>
+    <div class="features">
+     <p>Unlimited Retailers</p>
+     <p>PAN Apply Service</p>
+     <p>Instant Coupon / Wallet</p>
+     <p>Fast ePAN</p>
+     <p>Failed Transaction Auto Refund</p>
+     <p>High Commission</p>
+     <p>Free 24/7 Support</p>
+     <p>Online Load Wallet</p>
+    </div>
+    <button class="choose" onclick="selectPlan('Distributor')">Select Distributor</button>
+   </div>
 
-<label>Email Address</label>
-<input name="email" type="email" required placeholder="Email Address">
-<button type="button" onclick="alert('Email OTP service अभी backend से जोड़नी बाकी है।')">Verify Email OTP</button>
+   <div class="plan" id="super">
+    <div class="planhead">
+     <h2>Super Distributor</h2>
+     <div class="price">₹333</div>
+     <div class="lifetime">LIFETIME MEMBERSHIP</div>
+    </div>
+    <div class="features">
+     <p>Create Distributor / RT</p>
+     <p>PAN Apply Service</p>
+     <p>Instant Coupon / Wallet</p>
+     <p>Fast ePAN</p>
+     <p>Failed Transaction Auto Refund</p>
+     <p>High Commission</p>
+     <p>Free 24/7 Support</p>
+     <p>Online Load Wallet</p>
+    </div>
+    <button class="choose" onclick="selectPlan('Super Distributor')">Select Super Distributor</button>
+   </div>
 
-<label>PAN Verification</label>
-<input value="PAN Verification Not Required" disabled>
+  </div>
+  <button class="next" onclick="goNext()">Next →</button>
+ </div>
 
-<label>Aadhaar Verification</label>
-<p class="note">Aadhaar OTP केवल UIDAI-अधिकृत KYC सेवा के माध्यम से सत्यापित होगा। इस डेमो फॉर्म में Aadhaar नंबर या OTP जमा नहीं किया जाता।</p>
+ <section class="formbox" id="registration">
+  <button class="back" type="button" onclick="goBack()">← Change Membership</button>
+  <h2 style="text-align:center;color:#17365f">Membership Registration</h2>
+  <p style="text-align:center;color:#718096">Complete your details to continue</p>
 
-<label>Shop / Business Name</label>
-<input name="businessName" required placeholder="Business Name">
+  <form id="registerForm">
+   <div class="section">Selected Membership</div>
+   <input id="selectedMembership" name="membership" readonly>
 
-<label>Business Type</label>
-<input name="businessType" required placeholder="Business Type">
+   <div class="section">Personal Information</div>
+   <div class="grid">
+    <div class="field"><label>Full Name *</label><input name="name" required placeholder="Enter Full Name"></div>
+    <div class="field"><label>Father's Name *</label><input name="fatherName" required placeholder="Enter Father's Name"></div>
+    <div class="field"><label>Date of Birth *</label><input name="dob" type="date" required></div>
+    <div class="field"><label>PAN Verification</label><input value="Not Required" disabled></div>
+   </div>
 
-<label>State</label>
-<input name="state" required placeholder="State">
+   <div class="section">Mobile & Email Verification</div>
+   <div class="grid">
+    <div class="field">
+     <label>Mobile Number *</label>
+     <div class="verify"><input name="mobile" type="tel" maxlength="10" pattern="[0-9]{10}" required placeholder="10 Digit Mobile Number"><button type="button" onclick="alert('Mobile OTP service will work after secure SMS provider integration.')">Get OTP</button></div>
+    </div>
+    <div class="field">
+     <label>Email Address *</label>
+     <div class="verify"><input name="email" type="email" required placeholder="Enter Email Address"><button type="button" onclick="alert('Email OTP service will work after email provider integration.')">Get OTP</button></div>
+    </div>
+   </div>
 
-<label>District</label>
-<input name="district" required placeholder="District">
+   <div class="section">Aadhaar Verification</div>
+   <div class="info">Aadhaar OTP verification will be provided through an authorized UIDAI KYC provider. This page does not collect Aadhaar number or OTP.</div>
+   
+   <div class="section">Business Information</div>
+   <div class="grid">
+    <div class="field"><label>Shop / Business Name *</label><input name="businessName" required placeholder="Enter Shop Name"></div>
+    <div class="field"><label>Business Type *</label><input name="businessType" required placeholder="Enter Business Type"></div>
+   </div>
 
-<label>Block / City</label>
-<input name="city" required placeholder="Block / City">
+   <div class="section">Address Details</div>
+   <div class="grid">
+    <div class="field"><label>State *</label><input name="state" required placeholder="Enter State"></div>
+    <div class="field"><label>District *</label><input name="district" required placeholder="Enter District"></div>
+    <div class="field"><label>Block / City *</label><input name="city" required placeholder="Enter Block / City"></div>
+    <div class="field"><label>PIN Code *</label><input name="pin" maxlength="6" pattern="[0-9]{6}" required placeholder="6 Digit PIN Code"></div>
+    <div class="field full"><label>Full Address *</label><textarea name="address" required placeholder="Enter Full Address"></textarea></div>
+   </div>
 
-<label>PIN Code</label>
-<input name="pin" required maxlength="6" pattern="[0-9]{6}" placeholder="PIN Code">
+   <div class="info">
+    Please check all details carefully. Account activation will take place after payment verification and required checks. Your login details will be provided securely after activation.
+   </div>
+   <button class="submit" type="submit">Submit Registration</button>
+  </form>
+ </section>
+</main>
 
-<label>Full Address</label>
-<textarea name="address" required placeholder="Full Address"></textarea>
-
-<button type="submit">Submit Registration</button>
-</form>
-<p class="note">Payment verification के बाद अकाउंट सक्रिय होगा। Login ID: SDS + Registered Mobile Number. Login के बाद ID जारी करने से पहले आवश्यक दस्तावेज़ जाँच और Admin Approval होगा।</p>
-</div>
+<footer>SHANU DIGITAL SERVICES · Secure · Reliable · Trusted</footer>
 
 <script>
-document.getElementById('registrationForm').addEventListener('submit',function(e){
-e.preventDefault();
-alert('यह Registration Form का प्रारूप है। वास्तविक Registration, OTP और Payment के लिए सुरक्षित Backend Integration आवश्यक है।');
+let chosenPlan="";
+function selectPlan(plan){
+ chosenPlan=plan;
+ document.querySelectorAll(".plan").forEach(p=>p.classList.remove("selected"));
+ const id=plan==="Retailer"?"retailer":plan==="Distributor"?"distributor":"super";
+ document.getElementById(id).classList.add("selected");
+}
+function goNext(){
+ if(!chosenPlan){alert("Please select a membership plan first.");return;}
+ document.getElementById("selectedMembership").value=chosenPlan;
+ document.getElementById("plans").style.display="none";
+ document.getElementById("registration").classList.add("show");
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function goBack(){
+ document.getElementById("registration").classList.remove("show");
+ document.getElementById("plans").style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+document.getElementById("registerForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("This is the registration page design. Secure backend, OTP verification, Aadhaar KYC and payment integration are still required before real registrations can be accepted.");
 });
 </script>
 </body>
