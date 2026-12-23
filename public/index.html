@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHANU DIGITAL SERVICES | PAN & Digital Services</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">S</div><div><b>SHANU DIGITAL SERVICES</b><small>PAN & DIGITAL SERVICE PORTAL</small></div></div>
+  <button class="menu" id="menuBtn">☰</button>
+  <nav id="nav"><a href="#dashboard">Dashboard</a><a href="#services">PAN Services</a><a href="#join">Join Network</a><a href="#reports">Reports</a><a href="#blog">Knowledge Centre</a><button class="navbtn" id="loginOpen">Login</button></nav>
+</header>
+<div class="ticker">Welcome to SHANU DIGITAL SERVICES · Distributor and Retailer registration enquiries are open</div>
+<main>
+<section class="welcome" id="dashboard"><div><span class="eyebrow">DIGITAL SERVICES • INDIA</span><h1>One Portal. Multiple Services.</h1><p>Manage PAN service enquiries, retailer onboarding, applications and payments from one place.</p><div class="actions"><a class="primary" href="#join">Become a Distributor / Retailer</a><button class="secondary" id="loginOpen2">Login to Dashboard</button></div></div><div class="heroCard"><span>PORTAL OVERVIEW</span><strong>SHANU</strong><b>DIGITAL SERVICES</b><small>Independent service platform</small></div></section>
+
+<section class="section" id="services"><div class="sectionhead"><div><span class="eyebrow">QUICK ACCESS</span><h2>Services</h2><p>PAN and wallet service directory</p></div><span class="muted">Choose a service</span></div>
+<div class="cards">
+<div class="tile pink"><i>▣</i><b>NSDL e-KYC PAN</b><small>New / Correction · Authorized route</small><button data-service="NSDL e-KYC PAN">Open service →</button></div>
+<div class="tile blue"><i>✍</i><b>NSDL e-Sign PAN</b><small>Photo & signature · New / Correction</small><button data-service="NSDL e-Sign PAN">Open service →</button></div>
+<div class="tile violet"><i>▤</i><b>UTI PSA Wallet Load</b><small>UTI authorized account only</small><button data-service="UTI PSA Wallet Load">Open service →</button></div>
+<div class="tile rose"><i>▣</i><b>Smart NSDL PAN</b><small>Subject to authorized access</small><button data-service="Smart NSDL PAN">Open service →</button></div>
+<div class="tile lavender"><i>▤</i><b>Offline PAN (UTI)</b><small>Authorized workflow only</small><button data-service="Offline PAN UTI">Open service →</button></div>
+<div class="tile blue"><i>▣</i><b>Smart UTI PAN</b><small>Pending UTI authorization</small><button data-service="Smart UTI PAN">Open service →</button></div>
+<div class="tile green"><i>⌕</i><b>Find PAN</b><small>Official search route</small><button data-service="Find PAN">Open service →</button></div>
+<div class="tile cyan"><i>▦</i><b>PAN Details Check</b><small>Authorized verification route</small><button data-service="PAN Details Check">Open service →</button></div>
+<div class="tile sky"><i>🚗</i><b>Vehicle Insurance</b><small>Partner service enquiry</small><button data-service="Vehicle Insurance">Open service →</button></div>
+<div class="tile peach"><i>₹</i><b>Add Money</b><small>Gateway configuration required</small><button id="payOpen">Add money →</button></div>
+</div></section>
+
+<section class="section" id="join"><div class="sectionhead"><div><span class="eyebrow">GROW YOUR BUSINESS</span><h2>Join Our Network</h2><p>Apply for a distributor, retailer or customer account.</p></div></div>
+<div class="joinGrid">
+<article class="joinCard"><div class="joinIcon">🏢</div><h3>Become a Distributor</h3><p>Submit your business details for review. Distributor access and downstream retailer onboarding are subject to written authorization and approval.</p><button class="primary full" data-role="distributor">Apply as Distributor</button></article>
+<article class="joinCard"><div class="joinIcon">🪪</div><h3>Become a Retailer</h3><p>Register your profile and submit an onboarding enquiry. UTI PSA ID is issued only by UTIITSL or its authorized channel.</p><button class="primary full" data-role="retailer">Apply as Retailer</button></article>
+<article class="joinCard"><div class="joinIcon">👤</div><h3>Customer Account</h3><p>Create an account to track your service enquiries and application updates.</p><button class="secondary full" data-role="customer">Create Account</button></article>
+</div>
+<div class="notice"><b>Important:</b> SHANU DIGITAL SERVICES is an independent platform and is not a government website or UTIITSL portal. UTI branding, live UTI login, ID issuance and paid UTI onboarding will only be enabled after written authorization. Do not pay any UTI ID fee through this demo portal.</div>
+</section>
+
+<section class="section" id="reports"><div class="sectionhead"><div><span class="eyebrow">ACCOUNT CENTRE</span><h2>Reports & Records</h2><p>Sign in to view your account information.</p></div></div><div class="reportGrid"><div>📈 <b>My Profits</b><small>Commission records, if enabled</small></div><div>📄 <b>Offline PAN History</b><small>Application enquiry records</small></div><div>📘 <b>Smart NSDL History</b><small>Application records</small></div><div>📗 <b>Smart UTI History</b><small>Authorization-pending records</small></div><div>☁ <b>UTI Upload / Objection</b><small>Available after authorization</small></div><div>🎟 <b>UTI Coupon History</b><small>Available after authorized integration</small></div><div>💳 <b>Payment History</b><small>Verified gateway transactions</small></div><div>🎧 <b>Complaints History</b><small>Support records</small></div></div></section>
+
+<section class="section blog" id="blog"><span class="eyebrow">LEARN & GROW</span><h2>PAN Knowledge Centre</h2><div class="blogGrid"><article><b>New PAN application guide</b><p>Learn about the official application routes and required information.</p></article><article><b>PAN correction guide</b><p>Understand the official correction process and supporting documents.</p></article><article><b>Retailer onboarding guide</b><p>Learn about eligibility, authorization and safe onboarding.</p></article></div></section>
+</main>
+<footer>© <span id="year"></span> SHANU DIGITAL SERVICES · Independent digital service platform</footer>
+
+<div class="modal" id="authModal"><div class="dialog"><button class="close" data-close>×</button><h2 id="authTitle">Login</h2><form id="authForm"><div id="registerFields" hidden><label>Full name<input name="name" autocomplete="name"></label><label>Mobile number<input name="phone" inputmode="tel"></label><label>Business / Shop name<input name="businessName"></label></div><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" minlength="8" required></label><input type="hidden" name="role" value="customer"><button class="primary full" id="authSubmit">Login</button></form><p class="switch"> <button id="switchAuth">Create an account</button></p><p id="authMessage" class="message"></p></div></div>
+
+<div class="modal" id="serviceModal"><div class="dialog"><button class="close" data-close>×</button><h2 id="serviceTitle">Service enquiry</h2><p class="muted">Submit an enquiry. This does not submit a PAN application to UTIITSL or Protean.</p><form id="serviceForm"><label>Applicant name<input name="applicantName" required></label><label>Contact number<input name="phone"></label><label>Notes<textarea name="notes"></textarea></label><button class="primary full">Submit enquiry</button></form><p id="serviceMessage" class="message"></p></div></div>
+
+<div class="modal" id="payModal"><div class="dialog"><button class="close" data-close>×</button><h2>Payment</h2><p class="muted">Payments remain disabled until the merchant account and gateway keys are configured. Only collect fees for clearly described, authorized services.</p><form id="payForm"><label>Amount (₹)<input name="amountRupees" type="number" min="1" step="1" required></label><label>Purpose<input name="purpose" value="Platform service fee" required></label><button class="primary full">Continue to secure payment</button></form><p id="payMessage" class="message"></p></div></div>
+
+<div class="modal" id="portalModal"><div class="dialog wide"><button class="close" data-close>×</button><div class="portalHead"><div><span class="eyebrow">SECURE PORTAL</span><h2 id="portalName">My Dashboard</h2><p id="portalUser" class="muted"></p></div><button class="secondary" id="logoutBtn">Logout</button></div><div class="stats" id="stats"></div><div class="portalActions"><button class="secondary" id="loadApps">My Applications</button><button class="secondary" id="loadPayments">Payment History</button><button class="secondary" id="loadUsers" hidden>Manage Users</button></div><pre id="portalData">Your account information will appear here.</pre></div></div>
+<script src="/app.js"></script>
+</body></html>
