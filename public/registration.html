@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHANU DIGITAL SERVICES - Registration</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#081426;color:#fff;font-family:Arial;padding:20px}
+.container{max-width:600px;margin:20px auto;background:#11243d;padding:24px;border-radius:16px;border:1px solid #b8954b}
+h2{text-align:center;color:#e5c477}
+p{text-align:center;color:#cbd5e1}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #52647b;border-radius:8px;background:#09182b;color:white}
+label{color:#e5c477}
+button{width:100%;padding:13px;background:#c49b4e;color:#101827;border:0;border-radius:8px;font-weight:bold;margin-bottom:15px}
+.note{font-size:12px;color:#cbd5e1;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>SHANU DIGITAL SERVICES</h2>
+<p>Membership Registration</p>
+
+<form id="registrationForm">
+<label>Membership Type</label>
+<select name="membership" required>
+<option value="">Select Membership</option>
+<option value="Retailer">Retailer</option>
+<option value="Distributor">Distributor</option>
+<option value="Super Distributor">Super Distributor</option>
+</select>
+
+<label>Full Name</label>
+<input name="name" required placeholder="Full Name">
+
+<label>Father's Name</label>
+<input name="fatherName" required placeholder="Father's Name">
+
+<label>Date of Birth</label>
+<input name="dob" type="date" required>
+
+<label>Mobile Number</label>
+<input name="mobile" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digit mobile number">
+<button type="button" onclick="alert('Mobile OTP service अभी backend से जोड़नी बाकी है।')">Verify Mobile OTP</button>
+
+<label>Email Address</label>
+<input name="email" type="email" required placeholder="Email Address">
+<button type="button" onclick="alert('Email OTP service अभी backend से जोड़नी बाकी है।')">Verify Email OTP</button>
+
+<label>PAN Verification</label>
+<input value="PAN Verification Not Required" disabled>
+
+<label>Aadhaar Verification</label>
+<p class="note">Aadhaar OTP केवल UIDAI-अधिकृत KYC सेवा के माध्यम से सत्यापित होगा। इस डेमो फॉर्म में Aadhaar नंबर या OTP जमा नहीं किया जाता।</p>
+
+<label>Shop / Business Name</label>
+<input name="businessName" required placeholder="Business Name">
+
+<label>Business Type</label>
+<input name="businessType" required placeholder="Business Type">
+
+<label>State</label>
+<input name="state" required placeholder="State">
+
+<label>District</label>
+<input name="district" required placeholder="District">
+
+<label>Block / City</label>
+<input name="city" required placeholder="Block / City">
+
+<label>PIN Code</label>
+<input name="pin" required maxlength="6" pattern="[0-9]{6}" placeholder="PIN Code">
+
+<label>Full Address</label>
+<textarea name="address" required placeholder="Full Address"></textarea>
+
+<button type="submit">Submit Registration</button>
+</form>
+<p class="note">Payment verification के बाद अकाउंट सक्रिय होगा। Login ID: SDS + Registered Mobile Number. Login के बाद ID जारी करने से पहले आवश्यक दस्तावेज़ जाँच और Admin Approval होगा।</p>
+</div>
+
+<script>
+document.getElementById('registrationForm').addEventListener('submit',function(e){
+e.preventDefault();
+alert('यह Registration Form का प्रारूप है। वास्तविक Registration, OTP और Payment के लिए सुरक्षित Backend Integration आवश्यक है।');
+});
+</script>
+</body>
+</html>
